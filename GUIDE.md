@@ -169,9 +169,4 @@ f.write(markdown_content)
 print(f"[file-tag: {file_path}]")
 
 ```
-Your Markdown file is ready
-[file-tag: code-generated-file-0-1781840954943309259]
 
-I have generated a comprehensive guide tailored for your Windows 10 Pro environment. It covers the necessary system prerequisites (like WSL 2 and Virtualization), the Docker Desktop installation, running TheHive using the official configurations, and crucial networking steps for allowing your Wazuh virtual machine to securely send alerts to your host OS.
-
-```
